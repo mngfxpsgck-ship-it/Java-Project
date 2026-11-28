@@ -12,11 +12,12 @@ public class Account{
         this.balance = balance;
     }
 
-    public int deposit(int money){
+    public int deposit(int money, String category){
         if(money > 0){
-            balance += money;           // TODO : 입금시 어떤 카테고리에 입금하는지 출력하는 거 만들기
+            balance += money;           
 
             System.out.println("--------------[입금]--------------");
+            System.out.println("[카테고리] " + category);
             System.out.println("[계좌] " + accountNumber + ": " + money + "원이 입금 됐습니다.");
             System.out.println("[계좌] " + accountNumber + ": " + balance + "원.");
             System.out.println("----------------------------------");
@@ -32,11 +33,12 @@ public class Account{
         return -9;  // error
     }
 
-    public int withdraw(int money){
+    public int withdraw(int money, String category){
         if(balance >= money){
             balance -= money;
 
             System.out.println("--------------[출금]--------------");
+            System.out.println("[카테고리] " + category);
             System.out.println(money + "원이 인출 됐습니다.");
             System.out.println("[계좌] " + accountNumber + ": " + balance + "원.");
             System.out.println("----------------------------------");
