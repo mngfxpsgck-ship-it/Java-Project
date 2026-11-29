@@ -4,9 +4,14 @@ public class Main{
         Manager manager = new Manager();
 
         manager.recordIncome("음식", 5, account);
-        manager.recordIncome("기타", 10, account);
+        manager.recordIncome("운동", 10, account);
         manager.recordExpense("운동", 50, account);
 
         manager.printLedger();
+
+        int foodTotal = manager.getTotalByCategory("음식");
+        System.out.println("음식 총합: " + foodTotal + "원");
+
+        System.out.println("운동 총합: " + manager.getTotalByCategory("운동") + "원");
     }
 }

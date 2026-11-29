@@ -14,7 +14,7 @@ public class Account{
 
     public int deposit(int money, String category){
         if(money > 0){
-            balance += money;           
+            balance += money;
 
             System.out.println("--------------[입금]--------------");
             System.out.println("[카테고리] " + category);
