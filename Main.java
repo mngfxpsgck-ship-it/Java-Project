@@ -1,5 +1,5 @@
 public class Main{
-    public static void main(String[] args) {
+    public static void main(String[] args){
         Account account = new Account("123-123456", 50000);
         Manager manager = new Manager();
 
@@ -13,5 +13,7 @@ public class Main{
         System.out.println("음식 총합: " + foodTotal + "원");
 
         System.out.println("운동 총합: " + manager.getTotalByCategory("운동") + "원");
+
+        manager.printLedgerByCategory("운동");
     }
 }
