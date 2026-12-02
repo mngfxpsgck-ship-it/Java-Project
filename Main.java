@@ -1,10 +1,40 @@
+import java.util.Scanner;
+
 public class Main{
     public static void main(String[] args){
-        Account account = new Account("123-123456", 50000);
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("계좌번호를 적어주세요: ");
+        String accountNumber = sc.nextLine();
+
+        Account account = new Account(accountNumber, 10000);
         Manager manager = new Manager();
 
-        manager.recordIncome("음식", 5, account);
-        manager.recordIncome("운동", 10, account);
+        int checkMenu = 0;
+        String category = "";
+        int amount = 0;
+
+        System.out.println("무엇을 하시겠습니까?");
+        System.out.println("--------------고르시오--------------");
+        System.out.println("1.입금  2.출금  3.영수증 출력");
+        System.out.println("----------------------------------");
+
+        checkMenu = sc.nextInt();
+
+        /*  // TODO : 아래 부분 코드 수정 예정
+        if(checkMenu == 1){
+
+            System.out.print("어디에 입금하시겠습니까? ");
+            category = sc.nextLine();
+
+            System.out.print("얼마를 입금하시겠습니까? ");
+            amount = sc.nextInt();
+
+            manager.recordIncome(category, amount, account);
+        }
+        */
+
+        /* manager.recordIncome("운동", 10, account);
         manager.recordExpense("운동", 50, account);
 
         manager.printLedger();
@@ -15,5 +45,6 @@ public class Main{
         System.out.println("운동 총합: " + manager.getTotalByCategory("운동") + "원");
 
         manager.printLedgerByCategory("운동");
+        */
     }
 }
