@@ -5,7 +5,7 @@ public class Manager{
     private int count = 0;
 
     public void recordIncome(String category, int amount, Account account){
-        int runDeposit = account.deposit(amount, category);  // deposit 실행 후 리턴값 저장
+        int runDeposit = account.deposit(category, amount);  // deposit 실행 후 리턴값 저장
 
         if (runDeposit == 0){
             ledger[count] = category + ": " + "+" + amount + "원";
@@ -22,7 +22,7 @@ public class Manager{
     }
 
     public void recordExpense(String category, int amount, Account account){
-        int runWithdraw = account.withdraw(amount, category);
+        int runWithdraw = account.withdraw(category, amount);
 
         if (runWithdraw == 0){
             ledger[count] = category + ": " + "-" + amount + "원";

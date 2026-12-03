@@ -12,7 +12,7 @@ public class Account{
         this.balance = balance;
     }
 
-    public int deposit(int money, String category){
+    public int deposit(String category, int money){
         if(money > 0){
             balance += money;
 
@@ -33,7 +33,7 @@ public class Account{
         return -9;  // error
     }
 
-    public int withdraw(int money, String category){
+    public int withdraw(String category, int money){
         if(balance >= money){
             balance -= money;
 

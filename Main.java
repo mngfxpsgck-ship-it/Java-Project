@@ -21,8 +21,8 @@ public class Main{
 
         checkMenu = sc.nextInt();
 
-        /*  // TODO : 아래 부분 코드 수정 예정
         if(checkMenu == 1){
+            sc.nextLine();
 
             System.out.print("어디에 입금하시겠습니까? ");
             category = sc.nextLine();
@@ -32,7 +32,6 @@ public class Main{
 
             manager.recordIncome(category, amount, account);
         }
-        */
 
         /* manager.recordIncome("운동", 10, account);
         manager.recordExpense("운동", 50, account);
