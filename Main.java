@@ -33,6 +33,18 @@ public class Main{
             manager.recordIncome(category, amount, account);
         }
 
+        else if (checkMenu == 2){
+            sc.nextLine();
+
+            System.out.print("어디에 출금하시겠습니까? ");
+            category = sc.nextLine();
+
+            System.out.print("얼마를 출금하시겠습니까? ");
+            amount = sc.nextInt();
+
+            manager.recordExpense(category, amount, account);
+        }
+
         /* manager.recordIncome("운동", 10, account);
         manager.recordExpense("운동", 50, account);
 
