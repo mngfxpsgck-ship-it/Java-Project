@@ -16,7 +16,7 @@ public class Main{
 
         System.out.println("무엇을 하시겠습니까?");
         System.out.println("--------------고르시오--------------");
-        System.out.println("1.입금  2.출금  3.영수증 출력");
+        System.out.println("1.입금  2.출금  3.장부 출력");
         System.out.println("----------------------------------");
 
         checkMenu = sc.nextInt();
@@ -43,6 +43,10 @@ public class Main{
             amount = sc.nextInt();
 
             manager.recordExpense(category, amount, account);
+        }
+
+        else if (checkMenu == 3){
+            manager.printLedger();
         }
 
         /* manager.recordIncome("운동", 10, account);
