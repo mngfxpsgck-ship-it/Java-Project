@@ -20,7 +20,7 @@ public class Account{
             System.out.println("[카테고리] " + category);
             System.out.println("[계좌] " + accountNumber + ": " + money + "원이 입금 됐습니다.");
             System.out.println("[계좌] " + accountNumber + ": " + balance + "원.");
-            System.out.println("----------------------------------");
+            System.out.println("----------------------------------\n");
 
             return 0;  // 입금 금액 0 초과시 0 반환
         }
@@ -41,7 +41,7 @@ public class Account{
             System.out.println("[카테고리] " + category);
             System.out.println(money + "원이 인출 됐습니다.");
             System.out.println("[계좌] " + accountNumber + ": " + balance + "원.");
-            System.out.println("----------------------------------");
+            System.out.println("----------------------------------\n");
 
             return 0;  // 잔액이 출금 금액보다 많으면 0 반환.
         }

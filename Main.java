@@ -13,41 +13,50 @@ public class Main{
         int checkMenu = 0;
         String category = "";
         int amount = 0;
+        boolean loopCheck = true;
 
-        System.out.println("무엇을 하시겠습니까?");
-        System.out.println("--------------고르시오--------------");
-        System.out.println("1.입금  2.출금  3.장부 출력");
-        System.out.println("----------------------------------");
+        while(loopCheck == true){
+            System.out.println("무엇을 하시겠습니까?");
+            System.out.println("--------------고르시오--------------");
+            System.out.println("1.입금  2.출금  3.장부 출력  4.종료");
+            System.out.println("----------------------------------");
+            System.out.print("숫자입력: ");
 
-        checkMenu = sc.nextInt();
+            checkMenu = sc.nextInt();
 
-        if(checkMenu == 1){
-            sc.nextLine();
+            if(checkMenu == 1){
+                sc.nextLine();
 
-            System.out.print("어디에 입금하시겠습니까? ");
-            category = sc.nextLine();
+                System.out.print("어디에 입금하시겠습니까? ");
+                category = sc.nextLine();
 
-            System.out.print("얼마를 입금하시겠습니까? ");
-            amount = sc.nextInt();
+                System.out.print("얼마를 입금하시겠습니까? ");
+                amount = sc.nextInt();
 
-            manager.recordIncome(category, amount, account);
-        }
+                System.out.println("");
+                manager.recordIncome(category, amount, account);
+            }
 
-        else if (checkMenu == 2){
-            sc.nextLine();
+            else if(checkMenu == 2){
+                sc.nextLine();
 
-            System.out.print("어디에 출금하시겠습니까? ");
-            category = sc.nextLine();
+                System.out.print("어디에 출금하시겠습니까? ");
+                category = sc.nextLine();
 
-            System.out.print("얼마를 출금하시겠습니까? ");
-            amount = sc.nextInt();
+                System.out.print("얼마를 출금하시겠습니까? ");
+                amount = sc.nextInt();
 
-            manager.recordExpense(category, amount, account);
-        }
+                manager.recordExpense(category, amount, account);
+            }
 
-        else if (checkMenu == 3){
-            manager.printLedger();
-        }
+            else if(checkMenu == 3){
+                manager.printLedger();
+            }
+
+            else if(checkMenu == 4){
+                System.out.println("종료합니다.");
+                loopCheck = false;
+            }
 
         /* manager.recordIncome("운동", 10, account);
         manager.recordExpense("운동", 50, account);
@@ -61,5 +70,6 @@ public class Main{
 
         manager.printLedgerByCategory("운동");
         */
+        }
     }
 }
