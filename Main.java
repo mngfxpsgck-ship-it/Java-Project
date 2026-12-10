@@ -11,6 +11,7 @@ public class Main{
         Manager manager = new Manager();
 
         int checkMenu = 0;
+        int chooseOption = 0;
         String category = "";
         int amount = 0;
         boolean loopCheck = true;
@@ -50,6 +51,12 @@ public class Main{
             }
 
             else if(checkMenu == 3){
+                System.out.println("무슨 장부를 출력하시겠습니까?");
+                System.out.println("1.전체  2.입금  3.출금  4.카테고리");
+                chooseOption = sc.nextInt();
+
+                // TODO : 위에 옵션 구현하기
+                
                 manager.printLedger();
             }
 
